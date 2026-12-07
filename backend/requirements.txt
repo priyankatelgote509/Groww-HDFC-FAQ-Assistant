@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+requests
+beautifulsoup4
+trafilatura
+sentence-transformers
+chromadb
+groq
+pytest
+httpx
